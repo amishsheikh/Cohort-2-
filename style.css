@@ -1,0 +1,28 @@
+#box {
+  height: 400px;
+  width: 700px;
+  background-color: rgb(223, 226, 229);
+  font: 400;
+  color: rgb(228, 205, 205);
+  margin: 50px auto 30px auto; /* top auto bottom auto */
+  border: 2px solid black;
+  box-sizing: border-box;
+  border-radius: 10px;
+  text-align: center;
+  justify-content: center;
+}
+
+button {
+  display: block;
+  margin: 30px auto 0 auto; /* adds space above the button */
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: none;
+  background-color: #4CAF50;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #45a049;
+}
